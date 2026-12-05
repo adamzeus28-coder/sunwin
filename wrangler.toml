@@ -1,0 +1,8 @@
+name = "sunwin"
+main = "src/index.js"
+compatibility_date = "2026-05-01"
+
+# Khuyến nghị đặt TX_USER và TX_PASS qua `wrangler secret put` thay vì ghi thẳng vào file
+# [vars]
+# TX_USER = "kimnetvc"
+# TX_PASS = "Huykhang@123"
